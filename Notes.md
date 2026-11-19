@@ -101,3 +101,21 @@ Predictability and realized predictability: we may have a hypothetically high pr
 How quickly does the initial state separate from the predicted thing?
 
 Red vs white noise. Red = tougher reference to beat, contains a little bit of memory.
+
+# Lecture 6
+
+Data assimilation:
+
+Model vs observations: 
+- sparse vs global coverage
+- correct bias
+
+In general, it is interpolation, extrapolation, or smoothing, which resolves the question I had before.
+
+Precipitation in ERA-5 is prognostic. Precip observation is in general very bad. 
+
+Hindcast is exactly a forecast but in the past. "Hindcast is pretending to be a forecast."
+
+Filtering step in data assimilation continues the hindcast step. But I should not think about these two as same thing or compare them too much. In concept they are similar but they are for different purposes or practically they are for different things.
+
+The art in data assimilation is how do I write my uncertainties and how do I combine them. 
